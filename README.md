@@ -106,3 +106,11 @@ Curso: Banco de Dados | Quantidade de Turmas: 1
 - [x] CRUD completo (Create, Read, Update, Delete) via ORM.
 - [x] Consultas com relacionamento (JOINs).
 - [x] Filtros e ordenação.
+
+## 🖼️ Evidências
+
+![Projeto Local](evidencias/sga_projeto_local.png)
+![Rodando Aplicação](evidencias/sga_run_aplicacao.png)
+![Resultado Aplicação 1](evidencias/sga_running_1.png)
+![Resultado Aplicação 2](evidencias/sga_running_2.png)
+![Resultado Aplicação 3](evidencias/sga_running_3.png)
