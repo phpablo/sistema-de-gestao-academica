@@ -109,8 +109,28 @@ Curso: Banco de Dados | Quantidade de Turmas: 1
 
 ## 🖼️ Evidências
 
+### Projeto Local
 ![Projeto Local](evidencias/sga_projeto_local.png)
+<br>
+<hr>
+
+### Rodando Aplicação
 ![Rodando Aplicação](evidencias/sga_run_aplicacao.png)
+
+<br>
+<hr>
+
+### Resultado da Aplicação 1
 ![Resultado Aplicação 1](evidencias/sga_running_1.png)
+
+<br>
+<hr>
+
+### Resultado da Aplicação 2
 ![Resultado Aplicação 2](evidencias/sga_running_2.png)
+
+<br>
+<hr>
+
+### Resultado da Aplicação 3
 ![Resultado Aplicação 3](evidencias/sga_running_3.png)
