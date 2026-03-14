@@ -1,4 +1,12 @@
+```
+UFCA - UNIVERSIDADE FEDERAL DO CARIRI
+ANALISE E DESENVOLVIMENTO DE SISTEMAS - TURMA 2025
+DISCIPLINA PROJETO DE BANCO DE DADOS
+ALUNO: PABLO HENRIQUE LIMA DE ARAÚJO
+PROFESSOR : JAYR ALENCAR PEREIRA
+```
 # SGA - Sistema de Gestão Acadêmica (Etapa: ORM)
+
 
 Este projeto implementa o mapeamento objeto-relacional (ORM) para o Sistema de Gestão Acadêmica (SGA), utilizando o **Django ORM** e o banco de dados **PostgreSQL**.
 
@@ -87,12 +95,12 @@ Curso: Banco de Dados | Quantidade de Turmas: 1
 
 ## 📂 Arquivos do Projeto
 
-- **[sga/sga_db.sql](file:///c:/xampp/htdocs/sga/sga/sga_db.sql)**: Script SQL (DDL/DML) oficial do banco de dados.
-- **[sga/models.py](file:///c:/xampp/htdocs/sga/sga/models.py)**: Mapeamento ORM das classes para o PostgreSQL.
-- **[orm_operations.py](file:///c:/xampp/htdocs/sga/orm_operations.py)**: Implementação de CRUD e consultas relacionais.
-- **[setup/settings.py](file:///c:/xampp/htdocs/sga/setup/settings.py)**: Configuração central do Django com suporte a variáveis de ambiente.
+- **[sga/sga_db.sql](sga/sga_db.sql)**: Script SQL (DDL/DML) oficial do banco de dados.
+- **[sga/models.py](sga/models.py)**: Mapeamento ORM das classes para o PostgreSQL.
+- **[orm_operations.py](sga/orm_operations.py)**: Implementação de CRUD e consultas relacionais.
+- **[setup/settings.py](sga/setup/settings.py)**: Configuração central do Django com suporte a variáveis de ambiente.
 
-## ✅ Funcionalidades Implementadas conforme Diretrizes
+## ✅ Funcionalidades Implementadas
 - [x] Mapeamento de todas as tabelas principais.
 - [x] Pelo menos 2 relacionamentos (1-N, N-N).
 - [x] CRUD completo (Create, Read, Update, Delete) via ORM.
