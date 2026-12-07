@@ -43,11 +43,17 @@ Este projeto implementa o mapeamento objeto-relacional (ORM) para o Sistema de G
 
 Crie um arquivo `.env` na raiz do projeto e configure as suas credenciais:
 ```env
+DJANGO_SECRET_KEY=sua_chave_secreta
 DB_NAME=sga_db
 DB_USER=seu_usuario
 DB_PASSWORD=sua_senha
 DB_HOST=localhost
 DB_PORT=5432
+```
+
+Para gerar uma `DJANGO_SECRET_KEY` nova, rode:
+```bash
+python -c "from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())"
 ```
 
 ## 🚀 Comandos de Execução
